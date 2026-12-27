@@ -5,6 +5,17 @@ All notable changes to this project are listed here. Versions follow
 needs action when upgrading (a renamed or removed setting, a different folder
 layout, a changed webhook payload) only comes with a new major version.
 
+## [2.8.3] - 2026-12-27
+
+### Changed
+- Updated dependencies:
+  - fastapi from 0.167.0 to 0.168.3
+  - markdown-it-py from 4.3.0 to 4.4.0
+  - opentelemetry-api from 1.46.1 to 1.46.2
+  - starlette from 1.10.0 to 1.11.0
+  - uvicorn from 0.56.0 to 0.58.0
+  - linuxserver/baseimage-alpine from `75fb495` to `3f24289`
+
 ## [2.8.2] - 2026-12-25
 
 ### Security
@@ -1352,6 +1363,7 @@ First public release.
 - Review files and hand-editable split plans with `stacksplit rebuild`.
 - Request throttling and an Unraid template.
 
+[2.8.3]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.2...v2.8.3
 [2.8.2]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.1...v2.8.2
 [2.8.1]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.0...v2.8.1
 [2.8.0]: https://github.com/Tom-Joad/documentbutler/compare/v2.7.0...v2.8.0
