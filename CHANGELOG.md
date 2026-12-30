@@ -5,6 +5,12 @@ All notable changes to this project are listed here. Versions follow
 needs action when upgrading (a renamed or removed setting, a different folder
 layout, a changed webhook payload) only comes with a new major version.
 
+## [2.8.4] - 2026-12-30
+
+### Changed
+- Updated distribution packages, picked up by rebuilding the image:
+  - `musl` 1.2.6-r9
+
 ## [2.8.3] - 2026-12-27
 
 ### Changed
@@ -1363,6 +1369,7 @@ First public release.
 - Review files and hand-editable split plans with `stacksplit rebuild`.
 - Request throttling and an Unraid template.
 
+[2.8.4]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.3...v2.8.4
 [2.8.3]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.2...v2.8.3
 [2.8.2]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.1...v2.8.2
 [2.8.1]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.0...v2.8.1
