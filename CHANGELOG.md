@@ -5,6 +5,23 @@ All notable changes to this project are listed here. Versions follow
 needs action when upgrading (a renamed or removed setting, a different folder
 layout, a changed webhook payload) only comes with a new major version.
 
+## [2.8.5] - 2027-01-02
+
+### Changed
+- Updated dependencies:
+  - fastapi from 0.168.3 to 0.168.5
+  - ocrmypdf from 17.15.1 to 17.16.0
+  - pygments from 2.21.0 to 2.21.1
+  - pypdfium2 from 5.15.2 to 5.16.0
+  - rpds-py from 2026.9.1 to 2026.12.2
+  - starlette from 1.11.0 to 1.11.2
+  - webauthn from 3.0.1 to 3.1.0
+  - linuxserver/baseimage-alpine from `3f24289` to `3f1d597`
+
+### Security
+- Security updates of the distribution packages, picked up by rebuilding the image:
+  - `sqlite-libs` 3.54.1-r2 (CVE-2026-154739, CVE-2026-154740)
+
 ## [2.8.4] - 2026-12-30
 
 ### Changed
@@ -1369,6 +1386,7 @@ First public release.
 - Review files and hand-editable split plans with `stacksplit rebuild`.
 - Request throttling and an Unraid template.
 
+[2.8.5]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.4...v2.8.5
 [2.8.4]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.3...v2.8.4
 [2.8.3]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.2...v2.8.3
 [2.8.2]: https://github.com/Tom-Joad/documentbutler/compare/v2.8.1...v2.8.2
